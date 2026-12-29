@@ -1,0 +1,24 @@
+{
+  "name": "MANO Fresh Market",
+  "short_name": "MANO",
+  "id": "/ManoFreshMarket/",
+  "description": "MANO Fresh Market - Tempahan mudah untuk komuniti.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#174a38",
+  "theme_color": "#174a38",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
